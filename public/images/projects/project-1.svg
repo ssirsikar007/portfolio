@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a1d"/>
+      <stop offset="100%" stop-color="#0a0a0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#g1)"/>
+  <circle cx="980" cy="140" r="260" fill="#b6ff3c" opacity="0.12"/>
+  <text x="60" y="660" font-family="monospace" font-size="28" fill="#b6ff3c">// TODO: replace with real screenshot</text>
+  <text x="60" y="380" font-family="sans-serif" font-size="56" font-weight="700" fill="#f5f5f4">Realtime Collab Canvas</text>
+</svg>
